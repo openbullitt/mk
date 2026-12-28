@@ -83,6 +83,11 @@ header+.collage .backdrop{-webkit-mask-image:none}
 .collage{position:relative}
 .collage main{z-index:2}
 @media(max-width:760px){.collage main>section:first-child{padding-top:18rem}}
+.collage{position:relative;z-index:2;margin-top:-60px;-webkit-mask-image:linear-gradient(transparent,#000 50px);mask-image:linear-gradient(transparent,#000 50px)}
+.collage::before{content:none}
+.backdrop{background-size:auto,max(100%,150vh) auto;background-position:center top;background-repeat:no-repeat}
+@media(max-aspect-ratio:1/1){.backdrop{background-size:auto,max(100%,50vh) auto}}
+.sub .collage{margin-top:0;-webkit-mask-image:none;mask-image:none}
 </style>
 </head>
 <body>
@@ -129,7 +134,7 @@ header+.collage .backdrop{-webkit-mask-image:none}
     </div>
   </div>
 </section>
-<section id="artists"><div class="wrap split"><h2>Artists we’ve worked with</h2><ul class="roster"><li><a href="https://hankwilliams.com">Hank Williams</a></li><li><a href="https://hankjr.com">Hank Williams, Jr.</a></li><li><a href="https://hank3.com">Hank Williams III</a></li><li><a href="https://hollywilliams.com">Holly Williams</a></li><li>Hilary Williams</li><li>Sam Williams</li><li><a href="https://johnnycash.com">Johnny Cash</a></li><li>June Carter</li><li><a href="https://graceland.com">Elvis Presley</a></li><li>Claude King</li><li>Johnny Horton</li><li>Webb Pierce</li><li>Faron Young</li><li>Robyn Young</li></ul></div></section>
+<section id="artists"><div class="wrap split"><h2>Artists we’ve worked with</h2><ul class="roster"><li><a href="https://hankwilliams.com">Hank Williams</a></li><li><a href="https://hankjr.com">Hank Williams, Jr.</a></li><li><a href="https://hank3.com">Hank Williams III</a></li><li><a href="https://hollywilliams.com">Holly Williams</a></li><li>Hilary Williams</li><li><a href="https://samwilliamsofficial.com">Sam Williams</a></li><li><a href="https://johnnycash.com">Johnny Cash</a></li><li>June Carter</li><li><a href="https://graceland.com">Elvis Presley</a></li><li>Claude King</li><li>Johnny Horton</li><li>Webb Pierce</li><li>Faron Young</li><li>Robyn Young</li><li>Jack Smith</li><li><a href="https://www.strugglejennings.com">Struggle Jennings</a></li><li><a href="https://waylonjennings.com">Waylon Jennings</a></li><li><a href="https://shooterjennings.com">Shooter Jennings</a></li></ul></div></section>
 <section id="songs"><div class="wrap split" style="text-align:center"><h2>Songs written by Merle Kilgore</h2><a class="btn" href="songs.html">View the song catalog</a></div></section>
 <section id="listen">
   <div class="wrap split">
