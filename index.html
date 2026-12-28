@@ -74,6 +74,15 @@ header{position:relative;z-index:1;background:linear-gradient(#212123 calc(100% 
 @media(min-width:761px) and (max-width:1100px){nav.wrap{width:calc(100% - 2rem)}nav div{gap:.8rem;font-size:.88rem}.logo{gap:.6rem}.logo img{height:52px}.logo h1{font-size:1.15rem}}
 @media(max-width:760px){nav div{flex-wrap:wrap;justify-content:center;gap:.25rem 1.25rem}}
 .roster li{font-size:1.3rem;padding:.55rem 0}.roster{columns:2;text-align:center}.roster li{break-inside:avoid}
+header{background:#212123}
+.collage{margin-top:0}
+.collage main{padding-top:0}
+.collage main>section:first-child{padding-top:24rem}
+header+.collage .backdrop{-webkit-mask-image:none}
+.collage::before{content:"";position:absolute;left:0;right:0;top:0;height:110px;background:linear-gradient(#212123,#21212300);z-index:1;pointer-events:none}
+.collage{position:relative}
+.collage main{z-index:2}
+@media(max-width:760px){.collage main>section:first-child{padding-top:18rem}}
 </style>
 </head>
 <body>
