@@ -88,6 +88,15 @@ header+.collage .backdrop{-webkit-mask-image:none}
 .backdrop{background-size:auto,max(100%,150vh) auto;background-position:center top;background-repeat:no-repeat}
 @media(max-aspect-ratio:1/1){.backdrop{background-size:auto,max(100%,50vh) auto}}
 .sub .collage{margin-top:0;-webkit-mask-image:none;mask-image:none}
+#artists>.wrap{max-width:1040px}
+#artists .roster{columns:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+#artists .roster li{flex:0 1 calc(25% - 14px);min-width:150px;display:flex;border:0;padding:0;font:inherit}
+#artists .roster li>*{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;min-height:112px;padding:1rem .75rem;text-decoration:none;border:1px solid #d9c59655;outline:1px solid #d9c59622;outline-offset:-7px;background:linear-gradient(160deg,#ffffff12,#ffffff03);transition:transform .2s,border-color .2s,background .2s}
+#artists .nm{font:500 1.45rem/1.15 "Cormorant Garamond",Georgia,serif}
+#artists .go{font-size:.78rem;color:var(--gold)}
+#artists .roster a:hover,#artists .roster a:focus-visible{transform:translateY(-3px);border-color:var(--gold);background:linear-gradient(160deg,#d9c59633,#d9c5960a)}
+@media(max-width:760px){#artists .roster li{flex-basis:calc(50% - 14px);min-width:120px}#artists>.wrap{padding-inline:1rem}}
+@media(prefers-reduced-motion:reduce){#artists .roster li>*{transition:none}}
 </style>
 </head>
 <body>
@@ -120,10 +129,13 @@ header+.collage .backdrop{-webkit-mask-image:none}
   <div class="wrap split">
     <h2>Wyatt Merle Kilgore</h2><p class="years">1934–2005</p>
     <div class="story">
-<p>Wyatt Merle Kilgore was born in Chickasha, Oklahoma, and raised in Shreveport, Louisiana. He took up guitar young and was working as a disc jockey and musician by his mid-teens. At 14 he carried Hank Williams’ guitar at the Louisiana Hayride, the start of a bond with the Williams family that spanned three generations.</p>
-<p>He attended C. E. Byrd High School and Louisiana Tech, played radio and television shows, and debuted on the Grand Ole Opry. “More and More,” a song he wrote, gave Webb Pierce ten weeks at number one. Johnny Horton had a hit with “Johnny Reb,” and Kilgore scored his own with “Dear Mama” and “Love Has Made You Beautiful.”</p>
-<p>He co-wrote “Wolverton Mountain” with Claude King and “Ring of Fire” with June Carter. He played Carnegie Hall, drew crowds in Las Vegas, sang the title song of “Nevada Smith” and acted in films. He later managed Hank Williams, Jr.</p>
-<p>Kilgore was inducted into the Nashville Songwriters Hall of Fame in 1998. He died on February 6, 2005, and is buried in Hendersonville, Tennessee.</p>
+<p>Wyatt Merle Kilgore was born on August 9, 1934, in Chickasha, Oklahoma, to Wyatt and Gladys Kilgore, and was raised in Shreveport, Louisiana. At 14 he carried Hank Williams’ guitar at the Louisiana Hayride, beginning a friendship with the Williams family that spanned three generations. By 16 he was the Hayride’s principal guitarist. He attended C. E. Byrd High School and Louisiana Tech University.</p>
+<p>His first number one and million seller, “More and More,” was recorded by Webb Pierce. He wrote “Johnny Reb” for Johnny Horton and “The Folk Singer” for Tommy Roe, co-wrote “Wolverton Mountain” with Claude King, and co-wrote “Ring of Fire” with June Carter, a distant cousin. As a recording artist, he reached the country top ten with “Dear Mama” and “Love Has Made You Beautiful.”</p>
+<p>In the early 1960s Kilgore toured with Johnny Cash, and he later stood as best man when Cash married June Carter. In 1986 he was named executive vice president and head of management of Hank Williams, Jr. Enterprises. From his Nashville office, Merle Kilgore Management, he also guided other artists.</p>
+<p>He served as a vice president of the Country Music Association and sat on its board, and led both the Nashville Songwriters Foundation and the Nashville Songwriters Association International. He was also a board member of the Hank Williams Museum, the Texas Country Music Hall of Fame and the Tex Ritter Museum.</p>
+<p>His honors include induction into the Nashville Songwriters Hall of Fame in 1998 and the Oklahoma Music Hall of Fame in 2004. Merle Kilgore died on February 6, 2005, and rests in Hendersonville, Tennessee.</p>
+<p><strong style="font-size:1.6rem;color:var(--gold)">Merle Kilgore Management is still operating today, with the same dignity, knowledge and passion as always.</strong></p>
+
       <ul class="links" style="margin-top:2.5rem">
         <li><a href="https://nashvillesongwritersfoundation.com/Site/inductee?entry_id=1303"><b>Nashville Songwriters Hall of Fame</b><span>Inductee profile</span></a></li>
         <li><a href="https://www.countrymusichalloffame.org/about/collections/oral-history/merle-kilgore"><b>Country Music Hall of Fame and Museum</b><span>Oral history</span></a></li>
@@ -134,7 +146,7 @@ header+.collage .backdrop{-webkit-mask-image:none}
     </div>
   </div>
 </section>
-<section id="artists"><div class="wrap split"><h2>Artists we’ve worked with</h2><ul class="roster"><li><a href="https://hankwilliams.com">Hank Williams</a></li><li><a href="https://hankjr.com">Hank Williams, Jr.</a></li><li><a href="https://hank3.com">Hank Williams III</a></li><li><a href="https://hollywilliams.com">Holly Williams</a></li><li>Hilary Williams</li><li><a href="https://samwilliamsofficial.com">Sam Williams</a></li><li><a href="https://johnnycash.com">Johnny Cash</a></li><li>June Carter</li><li><a href="https://graceland.com">Elvis Presley</a></li><li>Claude King</li><li>Johnny Horton</li><li>Webb Pierce</li><li>Faron Young</li><li>Robyn Young</li><li>Jack Smith</li><li><a href="https://www.strugglejennings.com">Struggle Jennings</a></li><li><a href="https://waylonjennings.com">Waylon Jennings</a></li><li><a href="https://shooterjennings.com">Shooter Jennings</a></li></ul></div></section>
+<section id="artists"><div class="wrap split"><h2>Current and Former Artists</h2><ul class="roster"><li><a href="https://hankwilliams.com"><span class="nm">Hank Williams</span><span class="go">Official site ↗</span></a></li><li><a href="https://hankjr.com"><span class="nm">Hank Williams, Jr.</span><span class="go">Official site ↗</span></a></li><li><a href="https://hank3.com"><span class="nm">Hank Williams III</span><span class="go">Official site ↗</span></a></li><li><a href="https://hollywilliams.com"><span class="nm">Holly Williams</span><span class="go">Official site ↗</span></a></li><li><a href="https://hilarywilliams.me"><span class="nm">Hilary Williams</span><span class="go">Official site ↗</span></a></li><li><a href="https://samwilliamsofficial.com"><span class="nm">Sam Williams</span><span class="go">Official site ↗</span></a></li><li><a href="https://johnnycash.com"><span class="nm">Johnny Cash</span><span class="go">Official site ↗</span></a></li><li><a href="https://junecartercash.com"><span class="nm">June Carter Cash</span><span class="go">Official site ↗</span></a></li><li><a href="https://graceland.com"><span class="nm">Elvis Presley</span><span class="go">Official site ↗</span></a></li><li><div><span class="nm">Claude King</span></div></li><li><div><span class="nm">Johnny Horton</span></div></li><li><div><span class="nm">Webb Pierce</span></div></li><li><a href="https://kidrock.com"><span class="nm">Kid Rock</span><span class="go">Official site ↗</span></a></li><li><div><span class="nm">Faron Young</span></div></li><li><div><span class="nm">Robyn Young</span></div></li><li><a href="https://jacksmithmusic.com"><span class="nm">Jack Smith</span><span class="go">Official site ↗</span></a></li><li><a href="https://www.strugglejennings.com"><span class="nm">Struggle Jennings</span><span class="go">Official site ↗</span></a></li><li><a href="https://waylonjennings.com"><span class="nm">Waylon Jennings</span><span class="go">Official site ↗</span></a></li><li><a href="https://shooterjennings.com"><span class="nm">Shooter Jennings</span><span class="go">Official site ↗</span></a></li><li><a href="https://jellyroll615.com"><span class="nm">Jelly Roll</span><span class="go">Official site ↗</span></a></li><li><a href="https://fingereleven.com"><span class="nm">Finger Eleven</span><span class="go">Official site ↗</span></a></li><li><a href="https://yelawolf.com"><span class="nm">Yelawolf</span><span class="go">Official site ↗</span></a></li><li><a href="https://tantricofficial.com"><span class="nm">Tantric</span><span class="go">Official site ↗</span></a></li></ul></div></section>
 <section id="songs"><div class="wrap split" style="text-align:center"><h2>Songs written by Merle Kilgore</h2><a class="btn" href="songs.html">View the song catalog</a></div></section>
 <section id="listen">
   <div class="wrap split">
@@ -143,7 +155,6 @@ header+.collage .backdrop{-webkit-mask-image:none}
 <ul class="links">
       <li><a href="https://open.spotify.com/artist/5MP4ZdhofIUip2uXxoCUld"><b>Merle Kilgore</b><span>Spotify</span></a></li>
       <li><a href="https://music.apple.com/us/artist/merle-kilgore/690593"><b>Merle Kilgore</b><span>Apple Music</span></a></li>
-      <li><a href="https://open.spotify.com/artist/0kdGmR2Jvo0DotxltjuijB"><b>Jack Smith</b><span>Spotify</span></a></li>
     </ul></div>
   </div>
 </section>
